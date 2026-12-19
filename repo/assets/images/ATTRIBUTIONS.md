@@ -9,5 +9,6 @@ These photos are bundled locally so the prototype does not depend on external im
 | `masala-dosa.jpg` | Ramesh NG | CC BY-SA 2.0 | [Masala Dosa.jpg](https://commons.wikimedia.org/wiki/File:Masala_Dosa.jpg) |
 | `idli-sambar.jpg` | Priyaradhakrishnan | CC BY-SA 4.0 | [Idli with sambar.jpg](https://commons.wikimedia.org/wiki/File:Idli_with_sambar.jpg) |
 | `veggie-burger.jpg` | ArildV | CC BY-SA 4.0 | [Eldostburgare June 2020 01.jpg](https://commons.wikimedia.org/wiki/File:Eldostburgare_June_2020_01.jpg) |
+| `r_ss.jpg` | Anugya Chidar | CC BY-SA 4.0 | [Idli Dosa with sambar.jpg](https://commons.wikimedia.org/wiki/File:Idli_Dosa_with_sambar.jpg) |
 
 Some closely related menu variations reuse the same dish photo (rolls, pizzas, and dosa varieties) because this is a demo menu. Existing project photos are retained for the remaining items.

@@ -24,6 +24,7 @@ const IMG = {
   "r_fj": "assets/images/r_fj.jpg",
   "r_pc": "assets/images/r_pc.jpg",
   "r_bh": "assets/images/r_bh.jpg",
+  "r_ss": "assets/images/r_ss.jpg",
   "hero": "assets/images/hero.jpg",
   "brand": "assets/images/brand.jpg"
 };
