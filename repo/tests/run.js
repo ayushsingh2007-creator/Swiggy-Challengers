@@ -1,5 +1,12 @@
 const {JSDOM,VirtualConsole}=require('jsdom');const fs=require('fs');
-const html=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf8');
+let html=fs.readFileSync(require('path').join(__dirname,'..','index.html'),'utf8');
+let bundledScripts='';
+for(const src of ['js/data.js','js/state.js','js/helpers.js','js/views.js','js/app.js']){
+ const code=fs.readFileSync(require('path').join(__dirname,'..',src),'utf8');
+ html=html.replace(`<script defer src="${src}"></script>`, '');
+ bundledScripts+=`<script>${code}</script>`;
+}
+html=html.replace('</body>',`${bundledScripts}</body>`);
 const errs=[];let pass=0,fail=0;
 const ok=(c,m)=>{c?pass++:(fail++,console.log('FAIL:',m))};
 function boot(saved,hash){const vc=new VirtualConsole();vc.on('jsdomError',e=>errs.push(e.message));vc.on('error',e=>errs.push(String(e)));

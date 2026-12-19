@@ -10,7 +10,7 @@ Working prototype for **Swiggy Food for Thought 2.0**. Hostel students skip a pr
 
 ## Run it
 
-It is one static file with no build step.
+It is a static web app with no build step. HTML, styles, app logic, and images are kept in separate files. The sample menu includes 15 dishes across five mock restaurants.
 
 ```bash
 # option 1: open index.html in a browser
@@ -47,9 +47,13 @@ Tap **Reset demo** in the top bar on any screen. It clears the skip, credit, car
 
 ## Architecture notes
 
-- `DB` (in `index.html`) is the data service layer. It uses `localStorage` today. Swap its `load` and `save` for Supabase later.
-- `R` and `IT` are mock restaurant data. There is no live Swiggy MCP integration.
-- Business rules live in `A.skipOk`, `A.undo`, `calc` and `cst`.
+- `index.html` is the page shell. Styles live in `css/styles.css`.
+- `js/data.js` contains mock restaurants, menu items, image paths, and decorative content.
+- Food thumbnails use local photos where available and a consistent emoji tile for dishes without a dedicated photo.
+- `js/state.js` stores demo state in this browser’s `localStorage`; tabs on the same device share updates.
+- `js/helpers.js` contains credit, cart, and formatting rules.
+- `js/views.js` contains the screen templates. `js/app.js` connects actions, routes, and rendering.
+- There is no live Swiggy MCP integration.
 
 ## Status
 
@@ -64,4 +68,4 @@ Tap **Reset demo** in the top bar on any screen. It clears the skip, credit, car
 
 - Data is stored per browser. Tabs on the same device sync. Different devices do not.
 - No authentication, and one hard-coded student.
-- The food photos embedded in `index.html` are supplied by the project owner. Confirm you hold the rights to them before any public release.
+- Food photos are local project assets. Confirm usage rights before any public release.
