@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" role="img" aria-labelledby="title desc">
+  <title id="title">Skip &amp; Swap</title>
+  <desc id="desc">A student skips a prepaid meal, saves food, and swaps the credit for a delivered meal.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#fff0df"/></linearGradient>
+    <linearGradient id="orange" x2="0" y2="1"><stop stop-color="#ff922e"/><stop offset="1" stop-color="#f46a16"/></linearGradient>
+    <linearGradient id="shirt" x2="0" y2="1"><stop stop-color="#ff9a3d"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#8a4a20" flood-opacity=".14"/></filter>
+  </defs>
+  <rect width="1600" height="640" rx="38" fill="url(#bg)"/>
+  <circle cx="128" cy="86" r="58" fill="#ffe4b3" opacity=".7"/><circle cx="1480" cy="540" r="94" fill="#ffdfac" opacity=".45"/>
+
+  <!-- Student with phone and saved meal -->
+  <g filter="url(#shadow)">
+    <ellipse cx="252" cy="565" rx="190" ry="24" fill="#e8c9a8" opacity=".55"/>
+    <path d="M83 566c7-120 61-193 153-193s151 73 159 193H83Z" fill="url(#shirt)"/>
+    <path d="M172 399c9 42 29 64 64 64s56-22 67-64l-29-31h-75l-27 31Z" fill="#ffd0a3"/>
+    <ellipse cx="237" cy="280" rx="101" ry="118" fill="#f2bd91"/>
+    <path d="M137 276c-3-91 43-146 114-146 57 0 93 32 106 86-36-12-51-36-57-58-30 35-82 48-157 42l-6 76Z" fill="#382722"/>
+    <path d="M152 221c19-44 67-72 117-68 33 2 62 17 79 39-36-4-53-17-65-35-29 29-74 45-131 45Z" fill="#4b3026"/>
+    <ellipse cx="204" cy="282" rx="8" ry="11" fill="#33251f"/><ellipse cx="276" cy="282" rx="8" ry="11" fill="#33251f"/>
+    <path d="M211 326q27 26 55 0" fill="none" stroke="#9f4c35" stroke-width="8" stroke-linecap="round"/>
+    <path d="M115 435q65 29 99 103" fill="none" stroke="#ffbc73" stroke-width="22" stroke-linecap="round"/>
+    <g transform="rotate(-11 350 429)"><rect x="315" y="370" width="75" height="123" rx="14" fill="#262932"/><rect x="322" y="380" width="61" height="96" rx="8" fill="#f8fcff"/><circle cx="352" cy="484" r="4" fill="#ff8a22"/><rect x="332" y="398" width="42" height="8" rx="4" fill="#ff8a22"/><rect x="332" y="415" width="34" height="5" rx="3" fill="#d8e2e8"/><rect x="332" y="428" width="39" height="5" rx="3" fill="#d8e2e8"/></g>
+    <g transform="translate(70 468)"><ellipse cx="77" cy="75" rx="77" ry="18" fill="#d7a46a"/><path d="M11 31h132l-15 47H27L11 31Z" fill="#fff" stroke="#e6cba9" stroke-width="4"/><path d="M21 28q12-33 56-33t56 33H21Z" fill="#f4bd58"/><circle cx="50" cy="30" r="5" fill="#6e9b3e"/><circle cx="95" cy="26" r="5" fill="#6e9b3e"/><path d="M44 48h65" stroke="#ff9b35" stroke-width="8" stroke-linecap="round"/></g>
+  </g>
+  <g fill="#f47a19"><path d="m98 184 11 23 25 4-18 17 4 25-22-12-22 12 4-25-18-17 25-4Z"/><path d="m421 222 7 15 17 2-12 12 3 17-15-8-15 8 3-17-12-12 17-2Z"/></g>
+
+  <!-- Clear central message -->
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <rect x="510" y="110" width="580" height="420" rx="42" fill="#fff" opacity=".78" stroke="#ffe1c4" stroke-width="3"/>
+    <circle cx="800" cy="166" r="34" fill="url(#orange)"/><path d="M784 166a16 16 0 0 1 27-11m5 11a16 16 0 0 1-27 11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="m808 147 5 8-9 2m-9 26-5-8 9-2" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="800" y="267" font-size="86" font-weight="800" letter-spacing="-3" fill="#24252b">SKIP <tspan fill="#f97316">&amp;</tspan></text>
+    <text x="800" y="356" font-size="86" font-weight="800" letter-spacing="-3" fill="#24252b">SWAP</text>
+    <text x="800" y="408" font-size="25" font-weight="700" fill="#63594f">Skip your mess meal. Save food.</text>
+    <text x="800" y="443" font-size="25" font-weight="700" fill="#63594f">Use your credit for something you love.</text>
+    <g font-size="17" font-weight="700" fill="#a84d0b">
+      <rect x="572" y="472" width="136" height="38" rx="19" fill="#fff0df"/><text x="640" y="497">SKIP DINNER</text>
+      <rect x="732" y="472" width="136" height="38" rx="19" fill="#fff0df"/><text x="800" y="497">SAVE FOOD</text>
+      <rect x="892" y="472" width="136" height="38" rx="19" fill="#fff0df"/><text x="960" y="497">SWAP CREDIT</text>
+    </g>
+  </g>
+
+  <!-- Delivery scooter and meal bag -->
+  <g filter="url(#shadow)">
+    <ellipse cx="1320" cy="564" rx="202" ry="23" fill="#e8c9a8" opacity=".55"/>
+    <circle cx="1223" cy="517" r="48" fill="#30343a"/><circle cx="1223" cy="517" r="25" fill="#d7e0e5"/><circle cx="1421" cy="517" r="48" fill="#30343a"/><circle cx="1421" cy="517" r="25" fill="#d7e0e5"/>
+    <path d="M1214 501q14-79 86-88h49l58 77q14 19 0 36h-72l-47-43h-47l-27 41h-29q-17-8-12-23l18-30" fill="url(#orange)" stroke="#d95810" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M1300 413h52l29 42h-69l-23-20Z" fill="#dbf3f6" stroke="#6c777d" stroke-width="7" stroke-linejoin="round"/>
+    <path d="m1342 402 35-24 35 9 29 36-14 16h-52Z" fill="#34353a"/><path d="m1360 391 17-28 40 8 16 24Z" fill="#5c3b2b"/>
+    <path d="M1395 409q18-17 46-9l10 20-18 17h-29Z" fill="#f2bd91"/><circle cx="1433" cy="407" r="4" fill="#2d2723"/>
+    <path d="m1408 370 8-26 52 10 16 35-23 9-20-18Z" fill="#f97316"/><path d="m1428 372 40 7" stroke="#fff2de" stroke-width="8" stroke-linecap="round"/>
+    <rect x="1284" y="441" width="67" height="74" rx="10" fill="#fff6e8" stroke="#d85811" stroke-width="6"/><path d="M1300 441v-20h35v20" fill="none" stroke="#d85811" stroke-width="6"/><path d="M1310 464h16m-8-8v16" stroke="#f97316" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1450 137)"><circle r="56" fill="#fff" stroke="#ffd9ad" stroke-width="4"/><path d="M-27 8h54l-6 28h-42Z" fill="#f97316"/><path d="M-22 5q5-27 22-27T22 5Z" fill="#ffca62"/><path d="M-18-1h36" stroke="#fff0d3" stroke-width="4"/><circle cx="-12" cy="-4" r="3" fill="#5a9a45"/><circle cx="10" cy="-8" r="3" fill="#5a9a45"/></g>
+  <path d="M1168 150q26-31 52 0m-26-27v54" fill="none" stroke="#f49a38" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#77a947"><path d="M1461 253q-39-38-73-5 37 26 73 5Zm0 0q-8 43-48 47 5-41 48-47Z"/><path d="M1165 303q-34-32-63-4 32 22 63 4Zm0 0q-7 37-41 40 4-35 41-40Z"/></g>
+</svg>
