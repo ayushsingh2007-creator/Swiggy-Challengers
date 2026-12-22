@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09090b" />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem('lnd-theme');
+          const preferred = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : preferred;
+        } catch { document.documentElement.dataset.theme = 'dark'; }
+      })();
+    </script>
+    <meta name="description" content="Last Night Discount connects diners with great food at end-of-day prices and helps kitchens reduce food waste." />
+    <title>Last Night Discount</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
